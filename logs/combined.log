@@ -14,3 +14,6 @@
 {"level":"info","message":"DB:getAllPosts success","operation":"LIST_POSTS","page":1,"perPage":4,"searchTerm":null,"service":"code-connect","step":"DATABASE","timestamp":"2026-30-03 14:30:36"}
 {"level":"info","message":"DB:getAllPosts success","operation":"LIST_POSTS","page":1,"perPage":4,"searchTerm":null,"service":"code-connect","step":"DATABASE","timestamp":"2026-30-03 14:30:39"}
 {"level":"info","message":"DB:getAllPosts success","operation":"LIST_POSTS","page":1,"perPage":4,"searchTerm":null,"service":"code-connect","step":"DATABASE","timestamp":"2026-30-03 14:30:47"}
+{"level":"info","message":"DB:getAllPosts success","operation":"LIST_POSTS","page":1,"perPage":4,"searchTerm":null,"service":"code-connect","step":"DATABASE","timestamp":"2026-16-03 15:16:53"}
+{"environment":"development","level":"info","message":"[EVENT] PAGE_VIEW -> HOME_VIEW","operation":"HOME_VIEW","service":"code-connect","step":"PAGE_VIEW","timestamp":"2026-16-03 15:16:53","timezone":"UTC","userId":"4c9bcd1b-4651-476c-ae44-da176f04c590"}
+{"environment":"development","level":"info","message":"[EVENT] PAGE_VIEW -> POST_SLUG_VIEW","operation":"POST_SLUG_VIEW","service":"code-connect","slug":"construindo-spa-com-vuejs","step":"PAGE_VIEW","timestamp":"2026-29-03 15:29:34","timezone":"UTC","userId":"anonymous"}
