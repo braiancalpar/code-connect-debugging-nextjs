@@ -7,6 +7,8 @@ export async function GET(_request, { params }) {
   let userId = null;
   let slug = null;
 
+  // debugger
+
   try {
     // ✅ PROTEÇÃO: Validar autenticação antes de processar
     const supabase = await createClient();
