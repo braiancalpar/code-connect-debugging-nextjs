@@ -1,0 +1,19 @@
+{"level":"info","message":"Teste","service":"code-connect","timestamp":"2026-13-03 14:13:17","userId":"123"}
+{"level":"error","message":"Erro teste","service":"code-connect","timestamp":"2026-13-03 14:13:17"}
+{"level":"info","message":"DB:getAllPosts success","operation":"LIST_POSTS","page":1,"perPage":4,"searchTerm":null,"service":"code-connect","step":"DATABASE","timestamp":"2026-26-03 14:26:29"}
+{"level":"info","message":"DB:getAllPosts success","operation":"LIST_POSTS","page":1,"perPage":4,"searchTerm":null,"service":"code-connect","step":"DATABASE","timestamp":"2026-26-03 14:26:30"}
+{"level":"info","message":"DB:getAllPosts success","operation":"LIST_POSTS","page":1,"perPage":4,"searchTerm":null,"service":"code-connect","step":"DATABASE","timestamp":"2026-28-03 14:28:20"}
+{"level":"info","message":"DB:getAllPosts success","operation":"LIST_POSTS","page":1,"perPage":4,"searchTerm":null,"service":"code-connect","step":"DATABASE","timestamp":"2026-28-03 14:28:40"}
+{"level":"info","message":"DB:getAllPosts success","operation":"LIST_POSTS","page":1,"perPage":4,"searchTerm":null,"service":"code-connect","step":"DATABASE","timestamp":"2026-28-03 14:28:55"}
+{"level":"info","message":"DB:getAllPosts success","operation":"LIST_POSTS","page":1,"perPage":4,"searchTerm":null,"service":"code-connect","step":"DATABASE","timestamp":"2026-29-03 14:29:03"}
+{"level":"info","message":"DB:getAllPosts success","operation":"LIST_POSTS","page":1,"perPage":4,"searchTerm":null,"service":"code-connect","step":"DATABASE","timestamp":"2026-29-03 14:29:15"}
+{"level":"info","message":"DB:getAllPosts success","operation":"LIST_POSTS","page":1,"perPage":4,"searchTerm":null,"service":"code-connect","step":"DATABASE","timestamp":"2026-29-03 14:29:24"}
+{"level":"info","message":"DB:getAllPosts success","operation":"LIST_POSTS","page":1,"perPage":4,"searchTerm":null,"service":"code-connect","step":"DATABASE","timestamp":"2026-29-03 14:29:26"}
+{"level":"info","message":"DB:getAllPosts success","operation":"LIST_POSTS","page":1,"perPage":4,"searchTerm":null,"service":"code-connect","step":"DATABASE","timestamp":"2026-30-03 14:30:27"}
+{"level":"info","message":"DB:getAllPosts success","operation":"LIST_POSTS","page":1,"perPage":4,"searchTerm":null,"service":"code-connect","step":"DATABASE","timestamp":"2026-30-03 14:30:30"}
+{"level":"info","message":"DB:getAllPosts success","operation":"LIST_POSTS","page":1,"perPage":4,"searchTerm":null,"service":"code-connect","step":"DATABASE","timestamp":"2026-30-03 14:30:36"}
+{"level":"info","message":"DB:getAllPosts success","operation":"LIST_POSTS","page":1,"perPage":4,"searchTerm":null,"service":"code-connect","step":"DATABASE","timestamp":"2026-30-03 14:30:39"}
+{"level":"info","message":"DB:getAllPosts success","operation":"LIST_POSTS","page":1,"perPage":4,"searchTerm":null,"service":"code-connect","step":"DATABASE","timestamp":"2026-30-03 14:30:47"}
+{"level":"info","message":"DB:getAllPosts success","operation":"LIST_POSTS","page":1,"perPage":4,"searchTerm":null,"service":"code-connect","step":"DATABASE","timestamp":"2026-16-03 15:16:53"}
+{"environment":"development","level":"info","message":"[EVENT] PAGE_VIEW -> HOME_VIEW","operation":"HOME_VIEW","service":"code-connect","step":"PAGE_VIEW","timestamp":"2026-16-03 15:16:53","timezone":"UTC","userId":"4c9bcd1b-4651-476c-ae44-da176f04c590"}
+{"environment":"development","level":"info","message":"[EVENT] PAGE_VIEW -> POST_SLUG_VIEW","operation":"POST_SLUG_VIEW","service":"code-connect","slug":"construindo-spa-com-vuejs","step":"PAGE_VIEW","timestamp":"2026-29-03 15:29:34","timezone":"UTC","userId":"anonymous"}
