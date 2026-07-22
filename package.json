@@ -4,8 +4,9 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "next dev --turbopack",
-    "build": "next build --turbopack",
+    "dev": "next dev",
+    "dev:debug": "set NODE_OPTIONS=--inspect&& next dev",
+    "build": "next build",
     "start": "next start",
     "lint": "eslint",
     "seed": "node supabase/seed.js"
