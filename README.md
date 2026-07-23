@@ -41,6 +41,8 @@ O projeto implementa uma rede social completa com:
 ```bash
 # Ativar debug do servidor
 yarn run dev:debug  # NODE_OPTIONS='--inspect'
+                    ou
+npm run dev:debug #"set NODE_OPTIONS=--inspect&& next dev"
 ```
 
 ### 📊 **Logs Estruturados com Winston**
@@ -115,6 +117,8 @@ const showUpdateTime = useFeatureValue("show-update-time", false);
 ```bash
 # Inicie o servidor de desenvolvimento
 yarn run dev
+    ou
+npm run dev
 ```
 
 ## 📚 Mais informações
