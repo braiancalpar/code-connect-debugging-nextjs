@@ -203,11 +203,31 @@ export class DatabaseService {
         .single();
 
       if (error) {
+        logger.error("DB:createComment error", {
+          step: "DATABASE",
+          operation: "CREATE_COMMENT",
+          text,
+          authorId,
+          postId,
+          parentId,
+          error,
+        });
         throw error;
       }
 
       return data;
     } catch (error) {
+      logger.error("DB:createComment unexpected error", {
+        step: "DATABASE",
+        operation: "LIST_POSTS",
+        step: "DATABASE",
+        operation: "CREATE_COMMENT",
+        text,
+        authorId,
+        postId,
+        parentId,
+        error,
+      });
       throw error;
     }
   }
